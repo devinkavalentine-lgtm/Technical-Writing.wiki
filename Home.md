@@ -5,6 +5,14 @@ Welcome to the Technical-Writing wiki!
 
 # Heading Creation
 ## Table Creation
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=tTQL0KFamKo"> 
+		<img src="https://img.youtube.com/vi/tTQL0KFamKo/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
 ### Heading 3
 
 | Col1 | Col 2| Head |
