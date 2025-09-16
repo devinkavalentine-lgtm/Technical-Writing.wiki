@@ -7,4 +7,4 @@ Welcome to the Technical-Writing wiki!
 ---- | ---- |---- |
  Cheese | Bread| |
 
-#### ## # Heading 4
+#### Heading 4
